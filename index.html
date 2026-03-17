@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.544.0/dist/umd/lucide.min.js"></script>
+    <style>
+        :root {
+            --primary-color: #0A2463;
+            --secondary-color: #3E92CC;
+            --accent-color: #D8315B;
+            --background-color: #F8F8F8;
+            --text-color: #333333;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+        }
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #0d2d7a;
+        }
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .btn-secondary:hover {
+            background-color: #357ab8;
+        }
+        .hero-section {
+            background-image: url('https://images.pexels.com/photos/326333/pexels-photo-326333.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">GLORYPATH</a>
+            <div class="flex items-center">
+                <a href="#about" class="text-gray-600 hover:text-gray-800 px-4">About Us</a>
+                <a href="#products" class="text-gray-600 hover:text-gray-800 px-4">Products</a>
+                <a href="#wpc-gallery" class="text-gray-600 hover:text-gray-800 px-4">WPC Gallery</a>
+                <a href="#cases" class="text-gray-600 hover:text-gray-800 px-4">Cases</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-800 px-4">Contact</a>
+                <button id="lang-switch" class="ml-4 text-gray-600 hover:text-gray-800">中文</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section text-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl font-bold mb-4">LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD.</h1>
+                <p class="text-xl mb-8">Your Trusted Partner in International Trade</p>
+                <a href="#contact" class="btn-primary px-6 py-3 rounded-lg font-bold">Contact Us</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">About Us</h2>
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <img src="https://images.pexels.com/photos/263532/pexels-photo-263532.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Company Building" class="rounded-lg shadow-lg">
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <h3 class="text-2xl font-bold mb-4">Our Company</h3>
+                        <p class="text-gray-600 mb-4">LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD. is a professional international trading company specializing in the export of high-quality板材, WPC, and decorative materials. We are committed to providing our customers with the best products and services.</p>
+                        <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+                        <p class="text-gray-600">To build long-term relationships with our customers by providing them with high-quality products, competitive prices, and excellent service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Our Products</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://images.pexels.com/photos/1428277/pexels-photo-1428277.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Wood-based Panels" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Wood-based Panels</h3>
+                            <p class="text-gray-600 mb-4">High-quality wood-based panels for various applications.</p>
+                            <button class="btn-secondary px-4 py-2 rounded-lg">Learn More</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://images.pexels.com/photos/924675/pexels-photo-924675.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="WPC Products" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">WPC Products</h3>
+                            <p class="text-gray-600 mb-4">Eco-friendly WPC products with excellent performance.</p>
+                            <button class="btn-secondary px-4 py-2 rounded-lg">Learn More</button>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://images.pexels.com/photos/276514/pexels-photo-276514.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Decorative Materials" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Decorative Materials</h3>
+                            <p class="text-gray-600 mb-4">A wide range of decorative materials to meet your needs.</p>
+                            <button class="btn-secondary px-4 py-2 rounded-lg">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="wpc-gallery" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Outdoor WPC Products</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/ecom-shop-material/jpeg_m_205feaff2f7c48ac117fe8ec0cd8f9e3_sx_114818_www800-800~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1789301378&x-signature=PfJ9duenVQn8G9tDF5cOcKLcKkk%3D" alt="WPC Decking" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">WPC Decking</h3>
+                            <p class="text-gray-600">Durable and eco-friendly outdoor flooring solution.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://p11-doubao-search-sign.byteimg.com/ecom-shop-material/jpeg_m_52bb3037c94de44c50c37307bafb1f59_sx_607598_www800-800~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1789301378&x-signature=BlQShkLPwoSjG4SI%2BNImbRG1AtY%3D" alt="WPC Fencing" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">WPC Fencing</h3>
+                            <p class="text-gray-600">Beautiful and low-maintenance garden fencing.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/ecom-shop-material/jpeg_m_3a016841595bbdad17f0ad4fbab7b635_sx_301148_www1200-1200~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1789301378&x-signature=%2Fuy6eC2PPtoS6xX2FVPg0IwU%2BBE%3D" alt="WPC Wall Panels" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">WPC Wall Panels</h3>
+                            <p class="text-gray-600">Waterproof and decorative external wall cladding.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cases" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">International Trade Cases</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-bold mb-4">Case 1</h3>
+                        <p class="text-gray-600">Successfully exported a large quantity of WPC products to Europe, which were well received by customers.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-bold mb-4">Case 2</h3>
+                        <p class="text-gray-600">Established a long-term cooperation relationship with a major customer in the United States.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+                <div class="flex flex-col md:flex-row">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <form class="bg-white rounded-lg shadow-lg p-8">
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 font-bold mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-gray-700 font-bold mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-full px-6 py-3 rounded-lg font-bold">Submit</button>
+                        </form>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="bg-white rounded-lg shadow-lg p-8 h-full">
+                            <h3 class="text-xl font-bold mb-6">Contact Information</h3>
+                            <div class="mb-4">
+                                <i data-lucide="map-pin" class="inline-block mr-3"></i>
+                                <span>ROOM 111, BUDILDING A2-6-B, AREA A, LINYI COMPREHENSIVE TRADE PARK, LANSHAN SUB-DISTRICT, LANSHAN DISTRICT LINYI CITY SHANDONG PROVINCE</span>
+                            </div>
+                            <div class="mb-4">
+                                <i data-lucide="phone" class="inline-block mr-3"></i>
+                                <span>+86 17700736456</span>
+                            </div>
+                            <div class="mb-4">
+                                <i data-lucide="message-circle" class="inline-block mr-3"></i>
+                                <span>WhatsApp: +86 17700736456</span>
+                            </div>
+                            <div class="mb-4">
+                                <i data-lucide="mail" class="inline-block mr-3"></i>
+                                <span>glorypathmaterials@163.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const translations = {
+            en: {
+                nav: {
+                    about: "About Us",
+                    products: "Products",
+                    cases: "Cases",
+                    contact: "Contact",
+                    lang: "中文"
+                },
+                hero: {
+                    title: "LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD.",
+                    subtitle: "Your Trusted Partner in International Trade",
+                    cta: "Contact Us"
+                },
+                about: {
+                    title: "About Us",
+                    companyTitle: "Our Company",
+                    companyDesc: "LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD. is a professional international trading company specializing in the export of high-quality板材, WPC, and decorative materials. We are committed to providing our customers with the best products and services.",
+                    missionTitle: "Our Mission",
+                    missionDesc: "To build long-term relationships with our customers by providing them with high-quality products, competitive prices, and excellent service."
+                },
+                products: {
+                    title: "Our Products",
+                    panel: {
+                        title: "Wood-based Panels",
+                        desc: "High-quality wood-based panels for various applications.",
+                        btn: "Learn More"
+                    },
+                    wpc: {
+                        title: "WPC Products",
+                        desc: "Eco-friendly WPC products with excellent performance.",
+                        btn: "Learn More"
+                    },
+                    decorative: {
+                        title: "Decorative Materials",
+                        desc: "A wide range of decorative materials to meet your needs.",
+                        btn: "Learn More"
+                    }
+                },
+                cases: {
+                    title: "International Trade Cases",
+                    case1: {
+                        title: "Case 1",
+                        desc: "Successfully exported a large quantity of WPC products to Europe, which were well received by customers."
+                    },
+                    case2: {
+                        title: "Case 2",
+                        desc: "Established a long-term cooperation relationship with a major customer in the United States."
+                    }
+                },
+                wpcGallery: {
+                    title: "Outdoor WPC Products",
+                    decking: {
+                        title: "WPC Decking",
+                        desc: "Durable and eco-friendly outdoor flooring solution."
+                    },
+                    fencing: {
+                        title: "WPC Fencing",
+                        desc: "Beautiful and low-maintenance garden fencing."
+                    },
+                    wallPanels: {
+                        title: "WPC Wall Panels",
+                        desc: "Waterproof and decorative external wall cladding."
+                    }
+                },
+                contact: {
+                    title: "Contact Us",
+                    form: {
+                        name: "Name",
+                        email: "Email",
+                        message: "Message",
+                        submit: "Submit"
+                    },
+                    info: {
+                        title: "Contact Information",
+                        address: "ROOM 111, BUDILDING A2-6-B, AREA A, LINYI COMPREHENSIVE TRADE PARK, LANSHAN SUB-DISTRICT, LANSHAN DISTRICT LINYI CITY SHANDONG PROVINCE",
+                        phone: "+86 17700736456",
+                    whatsapp: "WhatsApp: +86 17700736456"
+                        email: "glorypathmaterials@163.com"
+                    }
+                },
+                footer: {
+                    copyright: "© 2025 LINYI GLORYPATH INTERNATIONAL TRADING CO., LTD. All Rights Reserved."
+                }
+            },
+            zh: {
+                nav: {
+                    about: "关于我们",
+                    products: "产品展示",
+                    cases: "贸易案例",
+                    contact: "联系我们",
+                    lang: "English"
+                },
+                hero: {
+                    title: "临沂荣耀路径国际贸易有限公司",
+                    subtitle: "您值得信赖的国际贸易伙伴",
+                    cta: "联系我们"
+                },
+                about: {
+                    title: "关于我们",
+                    companyTitle: "公司简介",
+                    companyDesc: "临沂荣耀路径国际贸易有限公司是一家专业的国际贸易公司，主要从事高质量板材、WPC和装饰材料的出口业务。我们致力于为客户提供最好的产品和服务。",
+                    missionTitle: "我们的使命",
+                    missionDesc: "通过提供高质量的产品、有竞争力的价格和优质的服务，与客户建立长期的合作关系。"
+                },
+                products: {
+                    title: "我们的产品",
+                    panel: {
+                        title: "人造板",
+                        desc: "用于各种应用的高质量人造板。",
+                        btn: "了解更多"
+                    },
+                    wpc: {
+                        title: "WPC产品",
+                        desc: "环保型WPC产品，性能卓越。",
+                        btn: "了解更多"
+                    },
+                    decorative: {
+                        title: "装饰材料",
+                        desc: "种类繁多的装饰材料，满足您的需求。",
+                        btn: "了解更多"
+                    }
+                },
+                cases: {
+                    title: "国际贸易案例",
+                    case1: {
+                        title: "案例一",
+                        desc: "成功向欧洲出口了大量WPC产品，受到客户的好评。"
+                    },
+                    case2: {
+                        title: "案例二",
+                        desc: "与美国的一家主要客户建立了长期的合作关系。"
+                    }
+                },
+                wpcGallery: {
+                    title: "室外木塑产品",
+                    decking: {
+                        title: "木塑地板",
+                        desc: "耐用且环保的户外 flooring解决方案。"
+                    },
+                    fencing: {
+                        title: "木塑围栏",
+                        desc: "美观且低维护的花园围栏。"
+                    },
+                    wallPanels: {
+                        title: "木塑墙板",
+                        desc: "防水且装饰性强的外墙挂板。"
+                    }
+                },
+                contact: {
+                    title: "联系我们",
+                    form: {
+                        name: "姓名",
+                        email: "邮箱",
+                        message: "留言",
+                        submit: "提交"
+                    },
+                    info: {
+                        title: "联系信息",
+                        address: "山东省临沂市兰山区兰山街道临沂综合贸易园区A区A2-6-B号楼111室",
+                        phone: "+86 17700736456",
+                    whatsapp: "WhatsApp: +86 17700736456"
+                        email: "glorypathmaterials@163.com"
+                    }
+                },
+                footer: {
+                    copyright: "© 2025 临沂荣耀路径国际贸易有限公司 版权所有。"
+                }
+            }
+        };
+
+        let currentLang = 'en';
+
+        function updateContent(lang) {
+            const t = translations[lang];
+            
+            // Nav
+            document.querySelectorAll('nav a')[1].textContent = t.nav.about;
+            document.querySelectorAll('nav a')[2].textContent = t.nav.products;
+            document.querySelectorAll('nav a')[3].textContent = t.nav.cases;
+            document.querySelectorAll('nav a')[4].textContent = t.nav.contact;
+            document.getElementById('lang-switch').textContent = t.nav.lang;
+
+            // Hero
+            document.querySelector('.hero-section h1').textContent = t.hero.title;
+            document.querySelector('.hero-section p').textContent = t.hero.subtitle;
+            document.querySelector('.hero-section a').textContent = t.hero.cta;
+
+            // About
+            document.querySelectorAll('section h2')[0].textContent = t.about.title;
+            document.querySelectorAll('#about h3')[0].textContent = t.about.companyTitle;
+            document.querySelectorAll('#about p')[0].textContent = t.about.companyDesc;
+            document.querySelectorAll('#about h3')[1].textContent = t.about.missionTitle;
+            document.querySelectorAll('#about p')[1].textContent = t.about.missionDesc;
+
+            // Products
+            document.querySelectorAll('section h2')[1].textContent = t.products.title;
+            document.querySelectorAll('#products h3')[0].textContent = t.products.panel.title;
+            document.querySelectorAll('#products p')[0].textContent = t.products.panel.desc;
+            document.querySelectorAll('#products button')[0].textContent = t.products.panel.btn;
+            document.querySelectorAll('#products h3')[1].textContent = t.products.wpc.title;
+            document.querySelectorAll('#products p')[1].textContent = t.products.wpc.desc;
+            document.querySelectorAll('#products button')[1].textContent = t.products.wpc.btn;
+            document.querySelectorAll('#products h3')[2].textContent = t.products.decorative.title;
+            document.querySelectorAll('#products p')[2].textContent = t.products.decorative.desc;
+            document.querySelectorAll('#products button')[2].textContent = t.products.decorative.btn;
+
+            // Cases
+            document.querySelectorAll('section h2')[2].textContent = t.cases.title;
+            document.querySelectorAll('#cases h3')[0].textContent = t.cases.case1.title;
+            document.querySelectorAll('#cases p')[0].textContent = t.cases.case1.desc;
+            document.querySelectorAll('#cases h3')[1].textContent = t.cases.case2.title;
+            document.querySelectorAll('#cases p')[1].textContent = t.cases.case2.desc;
+
+            // WPC Gallery
+            document.querySelectorAll('section h2')[2].textContent = t.wpcGallery.title;
+            document.querySelectorAll('#wpc-gallery h3')[0].textContent = t.wpcGallery.decking.title;
+            document.querySelectorAll('#wpc-gallery p')[0].textContent = t.wpcGallery.decking.desc;
+            document.querySelectorAll('#wpc-gallery h3')[1].textContent = t.wpcGallery.fencing.title;
+            document.querySelectorAll('#wpc-gallery p')[1].textContent = t.wpcGallery.fencing.desc;
+            document.querySelectorAll('#wpc-gallery h3')[2].textContent = t.wpcGallery.wallPanels.title;
+            document.querySelectorAll('#wpc-gallery p')[2].textContent = t.wpcGallery.wallPanels.desc;
+
+            // Contact
+            document.querySelectorAll('section h2')[3].textContent = t.contact.title;
+            document.querySelectorAll('label')[0].textContent = t.contact.form.name;
+            document.querySelectorAll('label')[1].textContent = t.contact.form.email;
+            document.querySelectorAll('label')[2].textContent = t.contact.form.message;
+            document.querySelector('form button').textContent = t.contact.form.submit;
+            document.querySelector('#contact h3').textContent = t.contact.info.title;
+            document.querySelectorAll('#contact .mb-4')[3].querySelector('span').textContent = t.contact.info.address;
+            document.querySelectorAll('#contact .mb-4')[4].querySelector('span').textContent = t.contact.info.phone;
+            document.querySelectorAll('#contact .mb-4')[5].querySelector('span').textContent = t.contact.info.email;
+
+            // Footer
+            document.querySelector('footer p').textContent = t.footer.copyright;
+
+            document.documentElement.lang = lang;
+        }
+
+        document.getElementById('lang-switch').addEventListener('click', () => {
+            currentLang = currentLang === 'en' ? 'zh' : 'en';
+            updateContent(currentLang);
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Form submitted successfully! We will contact you soon.');
+            document.querySelector('form').reset();
+        });
+
+        // Product detail buttons
+        document.querySelectorAll('#products button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                alert('Product details will be shown here.');
+            });
+        });
+    </script>
+</body>
+</html>
